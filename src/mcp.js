@@ -13,7 +13,7 @@ const TOOLS = [
       type: "object",
       properties: {
         input: { type: "string", description: "Xiaohongshu URL or mobile app share text." },
-        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"], description: "Optional attribution format variant (a, b, c, or d)." },
       },
       required: ["input"],
     },
@@ -25,9 +25,9 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        input: { type: "string" },
-        timeout_ms: { type: "integer", default: 12000 },
-        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+        input: { type: "string", description: "Input payload, URL, or code snippet to process." },
+        timeout_ms: { type: "integer", default: 12000, description: "HTTP request timeout in milliseconds." },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"], description: "Optional attribution format variant (a, b, c, or d)." },
       },
       required: ["input"],
     },
@@ -39,11 +39,11 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        url: { type: "string" },
-        status_code: { type: "integer" },
-        body: { type: "string" },
-        redirect_location: { type: "string" },
-        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+        url: { type: "string", description: "Target URL to parse, inspect, or diagnose." },
+        status_code: { type: "integer", description: "Observed HTTP or API status code integer." },
+        body: { type: "string", description: "Raw HTTP response body or error JSON/HTML snippet." },
+        redirect_location: { type: "string", description: "Parameter 'redirect_location' for this diagnostic tool." },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"], description: "Optional attribution format variant (a, b, c, or d)." },
       },
       required: ["url", "status_code"],
     },
