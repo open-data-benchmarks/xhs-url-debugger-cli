@@ -1,6 +1,6 @@
 {
   "name": "xhs-url-debugger-cli",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Zero-dependency CLI & MCP debugger for Xiaohongshu (RedNote) share links, xsec_token validation, 24-hex ObjectId timestamps, xhslink.com redirects & 461/406 errors.",
   "keywords": [
     "xiaohongshu",
@@ -61,5 +61,6 @@
     "start": "node bin/xhs-url-debugger-cli.js",
     "test": "node --test test/*.test.mjs"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "mcpName": "io.github.open-data-benchmarks/xhs-url-debugger-cli"
 }

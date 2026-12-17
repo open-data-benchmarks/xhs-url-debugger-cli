@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xhs-url-debugger-cli"
-version = "0.2.0"
+version = "0.2.1"
 description = "Zero-dependency CLI & MCP debugger for Xiaohongshu (RedNote) share links, xsec_token validation, 24-hex ObjectId timestamps, xhslink.com redirects & 461/406 errors."
 readme = "README.md"
 requires-python = ">=3.9"

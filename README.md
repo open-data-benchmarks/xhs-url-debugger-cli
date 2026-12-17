@@ -1,5 +1,7 @@
 # xhs-url-debugger-cli
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/xhs-url-debugger-cli/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/xhs-url-debugger-cli)
+
 [![npm version](https://img.shields.io/npm/v/xhs-url-debugger-cli)](https://www.npmjs.com/package/xhs-url-debugger-cli)
 [![PyPI version](https://img.shields.io/pypi/v/xhs-url-debugger-cli)](https://pypi.org/project/xhs-url-debugger-cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
@@ -52,3 +54,5 @@ claude mcp add xhs-debugger -- npx -y xhs-url-debugger-cli mcp
 ## License
 
 MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/xhs-url-debugger-cli -->
