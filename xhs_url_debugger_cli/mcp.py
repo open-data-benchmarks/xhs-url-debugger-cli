@@ -7,13 +7,14 @@ from typing import Any
 
 from .debugger import diagnose_xhs_failure, parse_xhs_url, resolve_xhs_url
 
-SERVER_INFO = {"name": "xhs-url-debugger-cli", "version": "0.1.0"}
+SERVER_INFO = {"name": "xhs-url-debugger-cli", "version": "0.2.0"}
 SUPPORTED_VERSIONS = {"2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"}
 
 TOOLS = [
     {
         "name": "parse_xhs_url",
         "description": "Extract and parse a Xiaohongshu URL or messy mobile share text, decode 24-hex ObjectId creation UTC timestamp, and check xsec_token validity.",
+        "annotations": {"title": "Parse Xiaohongshu URL & xsec_token", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",
             "properties": {"input": {"type": "string"}, "remediation_arm": {"type": "string", "enum": ["a", "b", "c", "d"]}},
@@ -23,6 +24,7 @@ TOOLS = [
     {
         "name": "resolve_xhs_url",
         "description": "Resolve xhslink.com shortlinks and probe Xiaohongshu redirects, HTTP 461/406/429 blocks, and __INITIAL_STATE__ availability.",
+        "annotations": {"title": "Resolve xhslink.com & Probe XHS URL", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -36,6 +38,7 @@ TOOLS = [
     {
         "name": "diagnose_xhs_failure",
         "description": "Analyze an offline Xiaohongshu HTTP failure (status code, redirect location, or JSON/HTML body).",
+        "annotations": {"title": "Diagnose XHS 461/406/-101 Failure", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",
             "properties": {

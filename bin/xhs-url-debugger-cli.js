@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { diagnoseXhsFailure, parseXhsUrl, resolveXhsUrl } from "../src/debugger.js";
 import { startMcpStdioServer } from "../src/mcp.js";
+import { formatPrettyReport } from "../src/pretty.js";
 
 function parseArgs(argv) {
   const args = [...argv];
@@ -20,13 +21,19 @@ function parseArgs(argv) {
   return { positional, flags };
 }
 
+function outputResult(title, res, flags) {
+  const wantPretty = Boolean(flags.pretty) || (Boolean(process.stdout.isTTY) && !flags.json);
+  if (wantPretty) console.log(formatPrettyReport(title, res, { useColor: !process.env.NO_COLOR }));
+  else console.log(JSON.stringify(res, null, 2));
+}
+
 function printHelp() {
-  console.log(`xhs-url-debugger-cli (v0.1.0)
+  console.log(`xhs-url-debugger-cli (v0.2.0)
 
 Usage:
-  xhs-url-debugger-cli parse "<url_or_share_text>" [--arm a|b|c|d]
-  xhs-url-debugger-cli resolve "<url_or_share_text>" [--timeout 12000] [--arm a|b|c|d]
-  xhs-url-debugger-cli diagnose --url <url> --status <code> [--body STR] [--location URL] [--arm a|b|c|d]
+  xhs-url-debugger-cli parse "<url_or_share_text>" [--arm a|b|c|d] [--pretty|--json]
+  xhs-url-debugger-cli resolve "<url_or_share_text>" [--timeout 12000] [--arm a|b|c|d] [--pretty|--json]
+  xhs-url-debugger-cli diagnose --url <url> --status <code> [--body STR] [--location URL] [--pretty|--json]
   xhs-url-debugger-cli mcp
 `);
 }
@@ -53,7 +60,7 @@ async function main() {
       process.exitCode = 2;
       return;
     }
-    console.log(JSON.stringify(parseXhsUrl(raw, { arm: flags.arm, customRef: flags.ref }), null, 2));
+    outputResult("Xiaohongshu URL Parse", parseXhsUrl(raw, { arm: flags.arm, customRef: flags.ref }), flags);
     return;
   }
   if (cmd === "resolve") {
@@ -63,29 +70,25 @@ async function main() {
       process.exitCode = 2;
       return;
     }
-    console.log(
-      JSON.stringify(
-        await resolveXhsUrl(raw, { timeoutMs: Number(flags.timeout || 12000), arm: flags.arm, customRef: flags.ref }),
-        null,
-        2
-      )
+    outputResult(
+      "Xiaohongshu Shortlink Resolve",
+      await resolveXhsUrl(raw, { timeoutMs: Number(flags.timeout || 12000), arm: flags.arm, customRef: flags.ref }),
+      flags
     );
     return;
   }
   if (cmd === "diagnose") {
-    console.log(
-      JSON.stringify(
-        diagnoseXhsFailure({
-          url: flags.url || positional[1] || "",
-          statusCode: Number(flags.status || 461),
-          body: flags.body || "",
-          redirectLocation: flags.location || "",
-          arm: flags.arm,
-          customRef: flags.ref,
-        }),
-        null,
-        2
-      )
+    outputResult(
+      "Xiaohongshu Failure Diagnosis",
+      diagnoseXhsFailure({
+        url: flags.url || positional[1] || "",
+        statusCode: Number(flags.status || 461),
+        body: flags.body || "",
+        redirectLocation: flags.location || "",
+        arm: flags.arm,
+        customRef: flags.ref,
+      }),
+      flags
     );
     return;
   }

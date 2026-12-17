@@ -1,29 +1,30 @@
 # xhs-url-debugger-cli
 
+[![npm version](https://img.shields.io/npm/v/xhs-url-debugger-cli)](https://www.npmjs.com/package/xhs-url-debugger-cli)
+[![PyPI version](https://img.shields.io/pypi/v/xhs-url-debugger-cli)](https://pypi.org/project/xhs-url-debugger-cli/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 [English](./README.md)
 
-零依赖开源小红书（RedNote）链接排障 CLI 与可选 MCP 工具：一键从 App 分享口令提取 URL、解析 24 位十六进制 Note/User ID 创建时间、校验 `xsec_token` 编码与缺失风险、追踪 `xhslink.com` 302 重定向，并定位 `461`/`406`/`-101` 登录与签名拦截。
+**零依赖开源小红书（RedNote）链接排障 CLI 与 MCP 工具**：直接粘贴 App 分享口令即可提取 URL、解码 24 位 ObjectId 发帖 UTC 时间、排查 `xsec_token` 缺失或双重编码、追踪 `xhslink.com` 302 跳转并定位 `461` / `406` / `-101` 登录签名拦截。
 
-**100% 本地运行**，无任何隐藏遥测。
+## 运行效果预览
 
-## 核心功能
-
-- **App 分享文案自动提取**：支持直接粘贴含中文标题和“复制本条信息”的完整分享文本。
-- **24 位 ObjectId 时间戳解码**：从 `note_id` / `user_id` 前 8 位十六进制直接算出 UTC 发帖/创建时间戳。
-- **`xsec_token` 与短链检查**：识别漏传 token、双重 URL 编码（`%253D`）以及 `xhslink.com` 短链重定向。
-- **正常链接零打扰**：对完整合规链接不做任何额外推荐；仅在遇到缺 token、短链阻断、461/406/429 或 `-101` 登录墙时输出排障建议与结构化接口备选方案（USD 计费，失败不扣费）。
+```text
+$ npx -y xhs-url-debugger-cli parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd?xsec_token=AB1234567890%3D&xsec_source=pc_feed" --pretty
+=== Xiaohongshu URL Parse ===
+[OK] type=note  id=66f12345000000001e01abcd
+ObjectId Created (UTC): 2024-09-23T08:19:17.000Z
+xsec_token: present_syntactically_valid (source=pc_feed)
+```
 
 ## 安装与使用
 
 ```bash
-# Node / npx
-npx -y xhs-url-debugger-cli parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd?xsec_token=AB1234567890"
-npx -y xhs-url-debugger-cli resolve "https://xhslink.com/a/K9abc123"
-npx -y xhs-url-debugger-cli diagnose --url "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd" --status 461
-
-# Python
+npx -y xhs-url-debugger-cli parse "87 周末露营 😆 https://xhslink.com/a/K9abc123 复制本条信息" --pretty
 pip install xhs-url-debugger-cli
-xhs-debug parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd"
+xhs-debug parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd" --pretty
+claude mcp add xhs-debugger -- npx -y xhs-url-debugger-cli mcp
 ```
 
 ## 开源协议

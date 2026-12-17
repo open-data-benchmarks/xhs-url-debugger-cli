@@ -1,21 +1,34 @@
 {
   "name": "xhs-url-debugger-cli",
-  "version": "0.1.0",
-  "description": "Parse Xiaohongshu (RedNote) share text & URLs, decode 24-hex ObjectId timestamps, inspect xsec_token validity, resolve xhslink.com redirects, and diagnose 461/406/login-wall blocks.",
+  "version": "0.2.0",
+  "description": "Zero-dependency CLI & MCP debugger for Xiaohongshu (RedNote) share links, xsec_token validation, 24-hex ObjectId timestamps, xhslink.com redirects & 461/406 errors.",
   "keywords": [
     "xiaohongshu",
     "rednote",
+    "xhs",
     "xsec_token",
     "xhslink",
+    "xiaohongshu-scraper",
+    "xiaohongshu-api",
+    "461-error",
+    "url-parser",
     "cli",
+    "modelcontextprotocol",
     "mcp",
-    "debugger",
-    "scraper"
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "ai-agents",
+    "web-scraping",
+    "debugger"
   ],
   "homepage": "https://github.com/open-data-benchmarks/xhs-url-debugger-cli",
   "repository": {
     "type": "git",
-    "url": "https://github.com/open-data-benchmarks/xhs-url-debugger-cli.git"
+    "url": "git+https://github.com/open-data-benchmarks/xhs-url-debugger-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/open-data-benchmarks/xhs-url-debugger-cli/issues"
   },
   "license": "MIT",
   "author": {
@@ -24,8 +37,8 @@
   },
   "type": "module",
   "bin": {
-    "xhs-url-debugger-cli": "./bin/xhs-url-debugger-cli.js",
-    "xhs-debug": "./bin/xhs-url-debugger-cli.js"
+    "xhs-url-debugger-cli": "bin/xhs-url-debugger-cli.js",
+    "xhs-debug": "bin/xhs-url-debugger-cli.js"
   },
   "main": "./src/debugger.js",
   "exports": {
@@ -36,6 +49,7 @@
     "bin/",
     "src/",
     "glama.json",
+    "Dockerfile",
     "LICENSE",
     "README.md",
     "README.zh-CN.md"
@@ -44,7 +58,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "start": "node ./bin/xhs-url-debugger-cli.js",
+    "start": "node bin/xhs-url-debugger-cli.js",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {}

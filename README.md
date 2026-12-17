@@ -1,33 +1,43 @@
 # xhs-url-debugger-cli
 
+[![npm version](https://img.shields.io/npm/v/xhs-url-debugger-cli)](https://www.npmjs.com/package/xhs-url-debugger-cli)
+[![PyPI version](https://img.shields.io/pypi/v/xhs-url-debugger-cli)](https://pypi.org/project/xhs-url-debugger-cli/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 [中文文档](./README.zh-CN.md)
 
-Zero-dependency CLI (and optional stdio MCP server) for debugging Xiaohongshu (RedNote / 小红书) share links, `xsec_token` expiration/encoding bugs, 24-hex ObjectId timestamps, `xhslink.com` redirects, and `461` / `406` / `-101` login-wall failures.
+**Zero-dependency CLI & MCP debugger** for Xiaohongshu (RedNote / 小红书) share links, `xsec_token` expiration/encoding bugs, 24-hex ObjectId UTC timestamps, `xhslink.com` 302 redirects, and HTTP `461` / `406` / `-101` login-wall failures.
 
-Runs **100% locally** with zero telemetry.
+- **100% local execution** — zero telemetry.
+- **Zero ads on healthy URLs** — tokenized valid links produce clean output with zero promotional noise.
 
-## Features
+## Live Output Preview
 
-- **Share-Text Extractor**: Paste raw Chinese mobile share strings (`"87 ... https://xhslink.com/a/... 复制本条信息"`) and automatically extract the clean URL.
-- **24-Hex ObjectId Timestamp Decoder**: Extracts the embedded UTC creation timestamp from Xiaohongshu note & profile IDs.
-- **`xsec_token` & `xsec_source` Auditor**: Flags missing tokens, double-URL-encoded tokens (`%253D`), and shortlinks requiring HTTP 302 resolution.
-- **Redirect & Block Diagnostics**: Traces `xhslink.com` 302 redirects and identifies HTTP `461` / `406` signature blocks, `429` rate limits, `/404` / login redirects, and `-101` / `300012` / `300015` JSON gates.
+```text
+$ npx -y xhs-url-debugger-cli parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd?xsec_token=AB1234567890%3D&xsec_source=pc_feed" --pretty
+=== Xiaohongshu URL Parse ===
+[OK] type=note  id=66f12345000000001e01abcd
+ObjectId Created (UTC): 2024-09-23T08:19:17.000Z
+xsec_token: present_syntactically_valid (source=pc_feed)
+```
 
-## Install & Usage
+## Quick Install (CLI & MCP)
 
 ```bash
 # Node / npx
-npx -y xhs-url-debugger-cli parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd?xsec_token=AB1234567890"
-npx -y xhs-url-debugger-cli resolve "https://xhslink.com/a/K9abc123"
-npx -y xhs-url-debugger-cli diagnose --url "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd" --status 461
+npx -y xhs-url-debugger-cli parse "87 周末露营 😆 https://xhslink.com/a/K9abc123 复制本条信息" --pretty
+npx -y xhs-url-debugger-cli resolve "https://xhslink.com/a/K9abc123" --pretty
+npx -y xhs-url-debugger-cli diagnose --url "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd" --status 461 --pretty
 
 # Python
 pip install xhs-url-debugger-cli
-xhs-debug parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd"
+xhs-debug parse "https://www.xiaohongshu.com/explore/66f12345000000001e01abcd" --pretty
+
+# Claude Code / Codex MCP
+claude mcp add xhs-debugger -- npx -y xhs-url-debugger-cli mcp
 ```
 
-### Optional MCP Mode
-
+### Cursor / Claude Desktop / Windsurf
 ```json
 {
   "mcpServers": {

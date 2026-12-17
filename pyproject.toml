@@ -4,19 +4,39 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xhs-url-debugger-cli"
-version = "0.1.0"
-description = "Parse Xiaohongshu (RedNote) share text & URLs, decode 24-hex ObjectId timestamps, inspect xsec_token validity, resolve xhslink.com redirects, and diagnose 461/406/login-wall blocks."
+version = "0.2.0"
+description = "Zero-dependency CLI & MCP debugger for Xiaohongshu (RedNote) share links, xsec_token validation, 24-hex ObjectId timestamps, xhslink.com redirects & 461/406 errors."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 authors = [
   { name = "Open Data Benchmarks", email = "tools@open-data-benchmarks.org" }
 ]
-keywords = ["xiaohongshu", "rednote", "xsec_token", "xhslink", "cli", "mcp", "debugger"]
+keywords = [
+  "xiaohongshu",
+  "rednote",
+  "xhs",
+  "xsec_token",
+  "xhslink",
+  "xiaohongshu-api",
+  "cli",
+  "mcp",
+  "mcp-server",
+  "claude-code",
+  "cursor",
+  "debugger"
+]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Debuggers",
 ]
 dependencies = []
 
@@ -27,6 +47,7 @@ xhs-debug = "xhs_url_debugger_cli.cli:main"
 [project.urls]
 Homepage = "https://github.com/open-data-benchmarks/xhs-url-debugger-cli"
 Repository = "https://github.com/open-data-benchmarks/xhs-url-debugger-cli"
+Issues = "https://github.com/open-data-benchmarks/xhs-url-debugger-cli/issues"
 
 [tool.setuptools.packages.find]
 include = ["xhs_url_debugger_cli*"]
