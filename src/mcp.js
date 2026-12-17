@@ -1,0 +1,115 @@
+import readline from "node:readline";
+import { diagnoseXhsFailure, parseXhsUrl, resolveXhsUrl } from "./debugger.js";
+
+const SERVER_INFO = { name: "xhs-url-debugger-cli", version: "0.1.0" };
+const SUPPORTED_VERSIONS = new Set(["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]);
+
+const TOOLS = [
+  {
+    name: "parse_xhs_url",
+    description: "Extract and parse a Xiaohongshu URL or messy mobile share text, decode 24-hex ObjectId creation UTC timestamp, and check xsec_token validity.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        input: { type: "string", description: "Xiaohongshu URL or mobile app share text." },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+      },
+      required: ["input"],
+    },
+  },
+  {
+    name: "resolve_xhs_url",
+    description: "Resolve xhslink.com shortlinks and probe Xiaohongshu redirects, HTTP 461/406/429 blocks, and __INITIAL_STATE__ availability.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        input: { type: "string" },
+        timeout_ms: { type: "integer", default: 12000 },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+      },
+      required: ["input"],
+    },
+  },
+  {
+    name: "diagnose_xhs_failure",
+    description: "Analyze an offline Xiaohongshu HTTP failure (status code, redirect location, or JSON/HTML body).",
+    inputSchema: {
+      type: "object",
+      properties: {
+        url: { type: "string" },
+        status_code: { type: "integer" },
+        body: { type: "string" },
+        redirect_location: { type: "string" },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+      },
+      required: ["url", "status_code"],
+    },
+  },
+];
+
+async function handleToolCall(name, args = {}) {
+  if (name === "parse_xhs_url") {
+    return parseXhsUrl(args.input, { arm: args.remediation_arm });
+  }
+  if (name === "resolve_xhs_url") {
+    return resolveXhsUrl(args.input, { timeoutMs: args.timeout_ms ?? 12000, arm: args.remediation_arm });
+  }
+  if (name === "diagnose_xhs_failure") {
+    return diagnoseXhsFailure({
+      url: args.url,
+      statusCode: args.status_code,
+      body: args.body || "",
+      redirectLocation: args.redirect_location || "",
+      arm: args.remediation_arm,
+    });
+  }
+  throw new Error(`Unknown tool: ${name}`);
+}
+
+export async function handleRpcMessage(msg) {
+  if (!msg || typeof msg !== "object" || msg.jsonrpc !== "2.0") {
+    return { jsonrpc: "2.0", id: msg?.id ?? null, error: { code: -32600, message: "Invalid Request" } };
+  }
+  const { id, method, params } = msg;
+  if (method === "notifications/initialized" || id === undefined) return null;
+  if (method === "initialize") {
+    const reqVer = params?.protocolVersion;
+    return {
+      jsonrpc: "2.0",
+      id,
+      result: { protocolVersion: SUPPORTED_VERSIONS.has(reqVer) ? reqVer : "2025-11-25", capabilities: { tools: {} }, serverInfo: SERVER_INFO },
+    };
+  }
+  if (method === "ping") return { jsonrpc: "2.0", id, result: {} };
+  if (method === "tools/list") return { jsonrpc: "2.0", id, result: { tools: TOOLS } };
+  if (method === "tools/call") {
+    try {
+      const data = await handleToolCall(params?.name, params?.arguments || {});
+      return {
+        jsonrpc: "2.0",
+        id,
+        result: { content: [{ type: "text", text: JSON.stringify(data, null, 2) }], structuredContent: data, isError: false },
+      };
+    } catch (err) {
+      return { jsonrpc: "2.0", id, result: { content: [{ type: "text", text: String(err?.message || err) }], isError: true } };
+    }
+  }
+  return { jsonrpc: "2.0", id, error: { code: -32601, message: `Method not found: ${method}` } };
+}
+
+export function startMcpStdioServer() {
+  const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
+  rl.on("line", async (line) => {
+    const s = line.trim();
+    if (!s) return;
+    let parsed;
+    try {
+      parsed = JSON.parse(s);
+    } catch {
+      process.stdout.write(JSON.stringify({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }) + "\n");
+      return;
+    }
+    const reply = await handleRpcMessage(parsed);
+    if (reply) process.stdout.write(JSON.stringify(reply) + "\n");
+  });
+}
