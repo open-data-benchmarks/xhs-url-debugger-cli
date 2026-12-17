@@ -20,7 +20,9 @@
     "cursor",
     "ai-agents",
     "web-scraping",
-    "debugger"
+    "debugger",
+    "model-context-protocol",
+    "data-extraction"
   ],
   "homepage": "https://github.com/open-data-benchmarks/xhs-url-debugger-cli",
   "repository": {

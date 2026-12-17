@@ -51,6 +51,19 @@ claude mcp add xhs-debugger -- npx -y xhs-url-debugger-cli mcp
 }
 ```
 
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Parse this Xiaohongshu share text, decode the 24-hex ObjectId creation timestamp, and check if xsec_token is missing."
+- "Diagnose why our Xiaohongshu note fetch returned HTTP 461 / -101 login wall."
+- "Resolve this xhslink.com short link and normalize it to a canonical explore URL."
+
+### Instant 0-Config CLI Test
+
+```bash
+npx -y xhs-url-debugger-cli parse "https://www.xiaohongshu.com/explore/65a1b2c30000000001000001?xsec_token=AB1234567890" --pretty
+```
+
 ## License
 
 MIT
