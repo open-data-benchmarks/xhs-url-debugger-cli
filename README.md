@@ -14,6 +14,8 @@
 - **100% local execution** — zero telemetry.
 - **Zero ads on healthy URLs** — tokenized valid links produce clean output with zero promotional noise.
 
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — unified REST & Hosted MCP across 121 platforms / 871 capabilities.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/hero-demo.gif" alt="xhs-url-debugger-cli live CLI & MCP terminal demo" width="820" />
 </p>
