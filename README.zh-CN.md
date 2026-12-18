@@ -2,9 +2,10 @@
 
 [![npm version](https://img.shields.io/npm/v/xhs-url-debugger-cli)](https://www.npmjs.com/package/xhs-url-debugger-cli)
 [![PyPI version](https://img.shields.io/pypi/v/xhs-url-debugger-cli)](https://pypi.org/project/xhs-url-debugger-cli/)
+[![CI](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-[English](./README.md)
+[English](./README.md) · **中文** · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 **零依赖开源小红书（RedNote）链接排障 CLI 与 MCP 工具**：直接粘贴 App 分享口令即可提取 URL、解码 24 位 ObjectId 发帖 UTC 时间、排查 `xsec_token` 缺失或双重编码、追踪 `xhslink.com` 302 跳转并定位 `461` / `406` / `-101` 登录签名拦截。
 

@@ -1,0 +1,151 @@
+{
+  "author": "Open Data Benchmarks",
+  "description": "Zero-dependency CLI & MCP debugger for Xiaohongshu (RedNote) share links, xsec_token validation, 24-hex ObjectId timestamps, xhslink.com redirects & 461/406 errors.",
+  "homepage": "https://github.com/open-data-benchmarks/xhs-url-debugger-cli",
+  "identifier": "open-data-benchmarks-xhs-url-debugger-cli",
+  "name": "xhs-url-debugger-cli",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "xsec_token",
+    "xhslink",
+    "xiaohongshu-scraper",
+    "xiaohongshu-api",
+    "461-error",
+    "url-parser",
+    "cli",
+    "modelcontextprotocol",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "ai-agents",
+    "web-scraping",
+    "debugger",
+    "model-context-protocol",
+    "data-extraction"
+  ],
+  "tools": [
+    {
+      "name": "parse_xhs_url",
+      "description": "Extract and parse a Xiaohongshu URL or messy mobile share text, decode 24-hex ObjectId creation UTC timestamp, and check xsec_token validity.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string",
+            "description": "Xiaohongshu URL or mobile app share text."
+          },
+          "remediation_arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "input"
+        ]
+      },
+      "annotations": {
+        "title": "Parse Xiaohongshu URL & xsec_token",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "resolve_xhs_url",
+      "description": "Resolve xhslink.com shortlinks and probe Xiaohongshu redirects, HTTP 461/406/429 blocks, and __INITIAL_STATE__ availability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string",
+            "description": "Input payload, URL, or code snippet to process."
+          },
+          "timeout_ms": {
+            "type": "integer",
+            "default": 12000,
+            "description": "HTTP request timeout in milliseconds."
+          },
+          "remediation_arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "input"
+        ]
+      },
+      "annotations": {
+        "title": "Resolve xhslink.com & Probe XHS URL",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "diagnose_xhs_failure",
+      "description": "Analyze an offline Xiaohongshu HTTP failure (status code, redirect location, or JSON/HTML body).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Target URL to parse, inspect, or diagnose."
+          },
+          "status_code": {
+            "type": "integer",
+            "description": "Observed HTTP or API status code integer."
+          },
+          "body": {
+            "type": "string",
+            "description": "Raw HTTP response body or error JSON/HTML snippet."
+          },
+          "redirect_location": {
+            "type": "string",
+            "description": "Parameter 'redirect_location' for this diagnostic tool."
+          },
+          "remediation_arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "url",
+          "status_code"
+        ]
+      },
+      "annotations": {
+        "title": "Diagnose XHS 461/406/-101 Failure",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "0.2.0"
+}

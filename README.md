@@ -4,9 +4,10 @@
 
 [![npm version](https://img.shields.io/npm/v/xhs-url-debugger-cli)](https://www.npmjs.com/package/xhs-url-debugger-cli)
 [![PyPI version](https://img.shields.io/pypi/v/xhs-url-debugger-cli)](https://pypi.org/project/xhs-url-debugger-cli/)
+[![CI](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-[中文文档](./README.zh-CN.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 **Zero-dependency CLI & MCP debugger** for Xiaohongshu (RedNote / 小红书) share links, `xsec_token` expiration/encoding bugs, 24-hex ObjectId UTC timestamps, `xhslink.com` 302 redirects, and HTTP `461` / `406` / `-101` login-wall failures.
 
