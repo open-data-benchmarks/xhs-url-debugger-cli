@@ -8,6 +8,10 @@
 
 **零依赖开源小红书（RedNote）链接排障 CLI 与 MCP 工具**：直接粘贴 App 分享口令即可提取 URL、解码 24 位 ObjectId 发帖 UTC 时间、排查 `xsec_token` 缺失或双重编码、追踪 `xhslink.com` 302 跳转并定位 `461` / `406` / `-101` 登录签名拦截。
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/hero-demo.gif" alt="xhs-url-debugger-cli 终端与 MCP 实时演示" width="820" />
+</p>
+
 ## 运行效果预览
 
 ```text
@@ -30,3 +34,9 @@ claude mcp add xhs-debugger -- npx -y xhs-url-debugger-cli mcp
 ## 开源协议
 
 MIT
+
+## 架构与数据流（零密钥本地执行）
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/architecture.svg" alt="xhs-url-debugger-cli 本地离线架构图" width="880" />
+</p>

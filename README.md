@@ -13,6 +13,10 @@
 - **100% local execution** — zero telemetry.
 - **Zero ads on healthy URLs** — tokenized valid links produce clean output with zero promotional noise.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/hero-demo.gif" alt="xhs-url-debugger-cli live CLI & MCP terminal demo" width="820" />
+</p>
+
 ## Live Output Preview
 
 ```text
@@ -63,6 +67,12 @@ claude mcp add xhs-debugger -- npx -y xhs-url-debugger-cli mcp
 ```bash
 npx -y xhs-url-debugger-cli parse "https://www.xiaohongshu.com/explore/65a1b2c30000000001000001?xsec_token=AB1234567890" --pretty
 ```
+
+## Architecture (Zero-Key Local Execution)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/architecture.svg" alt="xhs-url-debugger-cli offline deterministic architecture" width="880" />
+</p>
 
 ## License
 
