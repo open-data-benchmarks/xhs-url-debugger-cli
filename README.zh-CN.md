@@ -9,7 +9,7 @@
 
 **零依赖开源小红书（RedNote）链接排障 CLI 与 MCP 工具**：直接粘贴 App 分享口令即可提取 URL、解码 24 位 ObjectId 发帖 UTC 时间、排查 `xsec_token` 缺失或双重编码、追踪 `xhslink.com` 302 跳转并定位 `461` / `406` / `-101` 登录签名拦截。
 
-> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，失败请求 $0）** — 统一 REST 与 Hosted MCP，覆盖 121 平台 / 871 能力。
+> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，失败请求 $0）** — 统一 REST 与 Hosted MCP，覆盖 121 平台 / 873 能力。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/hero-demo.gif" alt="xhs-url-debugger-cli 终端与 MCP 实时演示" width="820" />
