@@ -7,7 +7,7 @@
 [![CI](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [USD Billing](./BILLING.md)
 
 **Zero-dependency CLI & MCP debugger** for Xiaohongshu (RedNote / 小红书) share links, `xsec_token` expiration/encoding bugs, 24-hex ObjectId UTC timestamps, `xhslink.com` 302 redirects, and HTTP `461` / `406` / `-101` login-wall failures.
 
