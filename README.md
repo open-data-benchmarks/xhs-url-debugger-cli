@@ -84,13 +84,22 @@ SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
 curl -sS -X POST https://api.everyinfra.com/api/v1/social \
   -H "Authorization: Bearer $SBX_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"platform":"github","action":"repository","params":{"url":"https://github.com/modelcontextprotocol/servers"}}'
+  -d '{"platform":"xiaohongshu","action":"search","params":{"keyword":"露营装备","page":1}}'
 
 # 3. Inspect live platform/capability counts & USD tiers (no auth)
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
 - Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-gh-b1](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-gh-b1)
+
+<!-- xhs-21-live-endpoints -->
+## All 21 Live Xiaohongshu Sync Endpoints (USD Pay-As-You-Go)
+
+When local `xsec_token` / cookie scraping hits HTTP `461` / `-101`, every single live sync endpoint below is available with `$0/mo` commitment and `$0` billed on failed calls:
+
+- **20 Standard Sync Endpoints (`$5.56 / 1K`, `$0.00556/call` — eligible for zero-signup sandbox `<= $0.006/call`)**: `search`, `search_suggest`, `search_users`, `note`, `note_location`, `comments`, `sub_comments`, `comments_batch`, `profile`, `user_posts`, `followers_list`, `following_list`, `hashtag`, `hashtag_detail`, `feed_categories`, `trending`, `video`, `product_search`, `product_detail`, `reviews`.
+- **1 Pugongying Creator Endpoint (`$16.00 / 1K`, `$0.016/call` — funded pay-as-you-go key required)**: `pgy_content_square`.
+- Deep-Dive Pricing & Schema: [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-gh-b1) · Chinese Docs: [everyinfra.com/xiaohongshu-api](https://everyinfra.com/xiaohongshu-api?ref=d2-xhsdbg-gh-b1)
 
 ## Architecture (Zero-Key Local Execution)
 

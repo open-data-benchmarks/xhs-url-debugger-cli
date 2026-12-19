@@ -43,3 +43,9 @@ MIT
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/architecture.svg" alt="xhs-url-debugger-cli 本地离线架构图" width="880" />
 </p>
+
+<!-- xhs-21-live-endpoints -->
+## 小红书 21 项现网同步接口参考
+- 20 项标准同步接口（`search`/`comments`/`sub_comments`/`comments_batch`/`note`/`profile` 等）：**`$5.56/1K`**（`$0.00556/次`，可直接走 `/api/v1/sandbox/token` 免注册沙盒测试）；
+- 蒲公英 `pgy_content_square`：**`$16.00/1K`**（`$0.016/次`，需正式按量 Key）；
+- 文档与报价：[everyinfra.com/xiaohongshu-api](https://everyinfra.com/xiaohongshu-api?ref=d2-xhsdbg-gh-b1)

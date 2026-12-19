@@ -30,3 +30,9 @@ npx -y xhs-url-debugger-cli parse "https://www.xiaohongshu.com/explore/675c12340
 - Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-xhsdbg-gh-b1","client_name":"xhs-url-debugger-cli"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Docs: https://everyinfra.com/en/docs
+
+<!-- xhs-21-live-endpoints -->
+## Live Xiaohongshu Endpoints Reference
+- 20 standard sync endpoints (`search`, `comments`, `sub_comments`, `comments_batch`, `note`, etc.): **`$5.56/1K`** (`$0.00556/call`, zero-signup sandbox eligible).
+- Pugongying `pgy_content_square`: **`$16.00/1K`** (`$0.016/call`, funded key required).
+- Docs: https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-gh-b1
