@@ -110,6 +110,10 @@ When local `xsec_token` / cookie scraping hits HTTP `461` / `-101`, every single
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/xhs-url-debugger-cli/main/assets/architecture.svg" alt="xhs-url-debugger-cli offline deterministic architecture" width="880" />
 </p>
 
+## Related Migration & Benchmark Guides
+
+- [Interactive XHS & Pinduoduo API Playground (Hugging Face Space)](https://huggingface.co/spaces/odb-curator/xiaohongshu-pinduoduo-api-playground) — Live browser inspector for `xsec_token`, HTTP 461, and all 21 XHS / 15 PDD sync endpoints.
+
 ## License
 
 MIT
