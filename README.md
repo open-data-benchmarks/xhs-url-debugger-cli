@@ -93,7 +93,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
-- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-gh-b1](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-gh-b1)
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/docs?ref=d2-xhsdbg-gh-b1](https://everyinfra.com/en/docs?ref=d2-xhsdbg-gh-b1)
 
 <!-- xhs-21-live-endpoints -->
 ## All 21 Live Xiaohongshu Sync Endpoints (USD Pay-As-You-Go)
