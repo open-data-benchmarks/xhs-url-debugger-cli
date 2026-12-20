@@ -52,3 +52,9 @@ npx -y xhs-url-debugger-cli diagnose --status 461 --pretty
 Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Регистрация](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/xhs-url-debugger-cli -->
+
+<!-- c3-socialjsonbot-ru -->
+## Быстрый тест в Telegram (без кода и регистрации)
+
+Проверяйте данные Xiaohongshu (RedNote), Pinduoduo, YouTube, Douyin и Bilibili прямо в чате или через Inline-режим в Telegram:
+- **[@SocialJsonBot (Telegram)](https://t.me/SocialJsonBot?start=d2-ru-repo-b1)** — мгновенный JSON-ответ прямо в Telegram-чате.
