@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-xhsdbg-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-xhsdbg-es-b1)
+
 > **Depurador de enlaces Xiaohongshu (RedNote), `xsec_token`, ObjectId y errores 461/406 — MCP y CLI**
 
 Analiza enlaces de **Xiaohongshu / RedNote**, valida parámetros `xsec_token`, decodifica fechas de publicación desde el ObjectId de 24 dígitos hexadecimales, resuelve `xhslink.com` y diagnostica bloqueos `461`/`406`.

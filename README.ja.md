@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-xhsdbg-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-xhsdbg-ja-b1)
+
 > **小紅書（Xiaohongshu / RedNote）URL 解析・`xsec_token` 検証・461/406 デバッグ MCP サーバー & CLI**
 
 **小紅書（Xiaohongshu / RedNote）** の共有リンク、`xhslink.com` 短縮 URL、`xsec_token` の有効性、24 桁 16 進 ObjectId の作成時刻デコード、および HTTP `461`/`406` ブロック原因をローカルで即座に解析します。
