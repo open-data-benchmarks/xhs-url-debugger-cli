@@ -9,6 +9,9 @@
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [USD Billing](./BILLING.md)
 
+<!-- direct-app-cta -->
+> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-xhsdbg-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+
 **Zero-dependency CLI & MCP debugger** for Xiaohongshu (RedNote / 小红书) share links, `xsec_token` expiration/encoding bugs, 24-hex ObjectId UTC timestamps, `xhslink.com` 302 redirects, and HTTP `461` / `406` / `-101` login-wall failures.
 
 - **100% local execution** — zero telemetry.
