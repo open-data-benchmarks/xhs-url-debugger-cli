@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.open-data-benchmarks/xhs-url-debugger-cli",
+  "description": "Zero-dependency CLI & MCP debugger for Xiaohongshu (RedNote) share links, xsec_token validation, 24-",
+  "repository": {
+    "url": "https://github.com/open-data-benchmarks/xhs-url-debugger-cli",
+    "source": "github"
+  },
+  "version": "0.2.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "xhs-url-debugger-cli",
+      "version": "0.2.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
