@@ -53,6 +53,6 @@ npx -y xhs-url-debugger-cli diagnose --status 461 --pretty
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (121 plataformas / 871 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Crear cuenta](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (138 plataformas / 1,134 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Crear cuenta](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/xhs-url-debugger-cli -->

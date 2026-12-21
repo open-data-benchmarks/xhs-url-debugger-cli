@@ -1,6 +1,6 @@
 # Transparent Pay-As-You-Go USD Billing (Xiaohongshu / RedNote API)
 
-> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0/mo subscription, failed requests $0).**
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0/mo subscription, per-key caps & transparent pay-as-you-go).**
 
 | Endpoint Group | Included Sync Actions | Live Price (USD) | Zero-Signup Sandbox? |
 |---|---|---|---|
