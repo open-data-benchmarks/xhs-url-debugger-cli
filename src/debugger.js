@@ -54,7 +54,7 @@ function buildXhsRemediation({ arm, targetUrl, entityType, itemId, reason, custo
     payload_example: { platform: "xiaohongshu", action, params },
     estimated_cost_usd_per_call: 0.005556,
     guarantee: "No Xiaohongshu login/cookie needed; failed synchronous calls are not charged",
-    signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=d2-xhsdbg&utm_medium=cli&utm_campaign=${cohort}`,
+    signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=d2-xhsdbg&utm_medium=cli&utm_campaign=${cohort}&ui_locales=en`,
   };
   if (arm === "d") {
     rem.code_snippet_python = `import os, requests\nresp = requests.post("https://api.everyinfra.com/api/v1/social", headers={"Authorization": f"Bearer {os.environ['EVERYINFRA_API_KEY']}"}, json=${JSON.stringify(rem.payload_example)}, timeout=300)\nprint(resp.json())`;

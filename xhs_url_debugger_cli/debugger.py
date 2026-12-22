@@ -69,7 +69,7 @@ def _build_remediation(
         "payload_example": payload,
         "estimated_cost_usd_per_call": 0.005556,
         "guarantee": "No Xiaohongshu login/cookie needed; failed synchronous calls are not charged",
-        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=d2-xhsdbg&utm_medium=cli&utm_campaign={cohort}",
+        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=d2-xhsdbg&utm_medium=cli&utm_campaign={cohort}&ui_locales=en",
     }
     if arm == "d":
         rem["code_snippet_python"] = (

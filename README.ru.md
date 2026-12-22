@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-xhsdbg-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-xhsdbg-ru-b1)
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-xhsdbg-ru-b1&ui_locales=en)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-xhsdbg-ru-b1&ui_locales=en)
 
 > **Отладчик ссылок Xiaohongshu (RedNote), `xsec_token`, ObjectId и ошибок 461/406 — MCP и CLI**
 
@@ -53,7 +53,7 @@ npx -y xhs-url-debugger-cli diagnose --status 461 --pretty
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (145 платформ / 1,269 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Регистрация](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (145 платформ / 1,274 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Регистрация](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/xhs-url-debugger-cli -->
 
