@@ -53,7 +53,7 @@ npx -y xhs-url-debugger-cli diagnose --status 461 --pretty
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (145 платформ / 1,274 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Регистрация](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (156 платформ / 1,595 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Регистрация](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/xhs-url-debugger-cli -->
 
