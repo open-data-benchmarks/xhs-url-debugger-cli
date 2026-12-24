@@ -5,7 +5,7 @@ description: Debug Xiaohongshu (RedNote) share links, xsec_token expiration/enco
 
 # xhs-url-debugger-cli
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 160 platforms / 1,713 capabilities.**
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 171 platforms / 1,753 capabilities.**
 
 ## Quick Start
 
