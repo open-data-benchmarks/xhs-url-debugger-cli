@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-xhsdbg-es-b1&ui_locales=en)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-xhsdbg-es-b1&ui_locales=en)
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas síncronas fallidas sin cobro, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-xhsdbg-es-b1&ui_locales=en)** · O prueba sin registro con **30 llamadas / pay-as-you-go USD** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-xhsdbg-es-b1&ui_locales=en)
 
 > **Depurador de enlaces Xiaohongshu (RedNote), `xsec_token`, ObjectId y errores 461/406 — MCP y CLI**
 
@@ -53,6 +53,6 @@ npx -y xhs-url-debugger-cli diagnose --status 461 --pretty
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (171 plataformas / 1,753 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Crear cuenta](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (176 plataformas / 1,785 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-xhsdbg-b-b1) · [Crear cuenta](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-b-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/xhs-url-debugger-cli -->
