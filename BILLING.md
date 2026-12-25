@@ -4,7 +4,7 @@
 
 | Endpoint Group | Included Sync Actions | Live Price (USD) | Zero-Signup Sandbox? |
 |---|---|---|---|
-| **20 Standard Xiaohongshu Sync Endpoints** | `search`, `search_suggest`, `search_users`, `note`, `note_location`, `comments`, `sub_comments`, `comments_batch`, `profile`, `user_posts`, `followers_list`, `following_list`, `hashtag`, `hashtag_detail`, `feed_categories`, `trending`, `video`, `product_search`, `product_detail`, `reviews` | **`$5.56 / 1K`** (`$0.00556/call`) | **Yes** (`30` calls or `5 US cents`, 24h) |
+| **20 Standard Xiaohongshu Sync Endpoints** | `search`, `search_suggest`, `search_users`, `note`, `note_location`, `comments`, `sub_comments`, `comments_batch`, `profile`, `user_posts`, `followers_list`, `following_list`, `hashtag`, `hashtag_detail`, `feed_categories`, `trending`, `video`, `product_search`, `product_detail`, `reviews` | **`$5.56 / 1K`** (`$0.00556/call`) | **Yes** (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), 24h) |
 | **Pugongying Creator Marketplace** | `pgy_content_square` | **`$16.00 / 1K`** (`$0.016/call`) | Funded pay-as-you-go key (`> $0.006/call` cap) |
 | **Failed / Blocked Requests** | All endpoints | **`$0.00`** | Never billed |
 
