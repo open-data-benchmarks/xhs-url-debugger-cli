@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/xhs-url-debugger-cli)](https://www.npmjs.com/package/xhs-url-debugger-cli) [![PyPI](https://img.shields.io/pypi/v/xhs-url-debugger-cli)](https://pypi.org/project/xhs-url-debugger-cli/) [![CI](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/xhs-url-debugger-cli/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Xiaohongshu xsec_token expired / HTTP 461 / 300011 cookie rot` → **Parse links locally in 1s, or query tokenless RedNote JSON (`23` XHS endpoints, **`98.8%`** comments success rate · `183` platforms / `1,872` capabilities + `17` AI search tools)**.
+**Pain → Fix:** `Xiaohongshu xsec_token expired / HTTP 461 / 300011 cookie rot` → **Parse links locally in 1s, or query tokenless RedNote JSON (`23` XHS endpoints, **`98.8%`** comments success rate · `183` platforms / `1,873` capabilities + `17` AI search tools)**.
 
 ```bash
 npx -y xhs-url-debugger-cli inspect "https://www.xiaohongshu.com/explore/65a1b2c3d4e5f60718293a4b"
@@ -116,7 +116,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**183 platforms / 1,872 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-xhs-1227)):
+Verified against EveryInfra's live catalog (**183 platforms / 1,873 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhsdbg-xhs-1227)):
 
 - [Xiaohongshu (RedNote) API Pricing & xsec_token Alternative Guide](https://everyinfra.com/en/blog/rnote-xiaohongshu-api-pricing-alternative?ref=d2-xhsdbg-g1-b2)
 - [F2 & MediaCrawler Douyin API Alternative (Zero-Cookie Production Guide)](https://everyinfra.com/en/blog/f2-mediacrawler-douyin-api-alternative?ref=d2-xhsdbg-g1-b2)
